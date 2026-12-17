@@ -26,7 +26,7 @@
   "dependencies": {
     "@assistant-ui/react-o11y": "0.0.47",
     "@assistant-ui/store": "0.3.20",
-    "convex": "^1.42.1",
+    "convex": "1.52.0",
     "qrcode-generator": "^1.5.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
